@@ -14,7 +14,7 @@
   },
   "keywords": [],
   "author": "",
-  "license": "LicenseRef-Velora-Proprietary",
+  "license": "SEE LICENSE IN LICENSE",
   "devDependencies": {
     "jest": "^29.7.0",
     "minimatch": "^10.2.4",
